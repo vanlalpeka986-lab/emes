@@ -1,0 +1,6 @@
+- Set the application timezone to Asia/Kolkata.
+- Display dates and times in IST.
+- Apply IST to scheduling.
+- Integrate to 3m3sapple@gmail.com
+- Integrate to Google Drive
+- Integrate to Google Spreadsheet Tools
